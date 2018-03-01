@@ -6,5 +6,7 @@ Welcome to the christian_singles wiki!
 * [MVP List](https://github.com/micahbello/christian_singles/wiki/MVP-List)
 * [Database Schema](https://github.com/micahbello/christian_singles/wiki/Database-Schema)
 * [Routes](https://github.com/micahbello/christian_singles/wiki/Routes)
+* [Sample State](https://github.com/micahbello/christian_singles/wiki/Sample-State)
+
 
 
