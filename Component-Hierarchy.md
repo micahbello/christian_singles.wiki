@@ -24,6 +24,7 @@ Profile
 Messages
 *All Messages Index Container
  *All Messages
+  *Individual Message
 *Current Conversation Container
  *Current Conversation
 
