@@ -20,6 +20,7 @@ Profile
  * Pictures
 * User Information (name, age, location, match% to current user, description)
 * Remaining User Information
+
 Messages
 *All Messages Index Container
  *All Messages
