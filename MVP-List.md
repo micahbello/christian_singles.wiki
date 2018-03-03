@@ -5,6 +5,7 @@ Potential dates will be ranked by a percentage that corresponds to how close he 
 Christian Single's features:
 
 **1. Create a new account, login, sign out, etc.**
-..**2. Available production README**
+``
+**2. Available production README**
 **3. Hosting on Heroku**
 **4. Browse and search other users by location, match percentage, as well as "Discovery Preferences."**
