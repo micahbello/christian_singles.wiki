@@ -13,7 +13,7 @@ Sample State
     height: 51
     occupation: "Entrepreneur",
     religion: "Catholic",
-    image: "image_url"
+    main_image: "image_url"
   },
   2: {
     id: 2,
@@ -24,7 +24,7 @@ Sample State
     height: null
     occupation: "Research Assistant",
     religion: "Catholic",
-    image: "image_url"
+    main_image: "image_url"
   },
   3: {
     id: 3,
@@ -35,7 +35,7 @@ Sample State
     height: 58
     occupation: "Government",
     religion: "Presbyterian",
-    image: "image_url"
+    main_image: "image_url"
   },
   4: {
     id: 4,
@@ -46,14 +46,14 @@ Sample State
     height: 54
     occupation: null,
     religion: "Christian Reformed",
-    image: "image_url"
+    main_image: "image_url"
     }
   },
  UI: {
   session: {
     id: 34,
     username: "Micah",
-    image: "image_url"
+    main_image: "image_url"
     },
   current_user: {
     id: 2,
@@ -63,7 +63,8 @@ Sample State
     location: {city: "Brooklyn", state: "NY"}, 
     last_online: "1/2/17",
     birthdate: "5/6/89",
-    images: [img1_url, image2_url, image_url3],
+    main_image: "image_url"
+    images: ["img1_url", "image2_url", "image_url3"],
     height: null,
     have_kids: "Have kids and they live with me",
     want_kids: "I don't want kids",
