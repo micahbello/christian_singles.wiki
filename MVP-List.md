@@ -14,8 +14,8 @@ Christian Single's features:
 **5. Messaging**
 * Users will be able to contact potential matches that they find appealing through instant messaging.
 
-**6. Personality Questions**
-* 
+**6. Personality and Preference Questions**
+* Users will answer questions that will allow for potential matches in the user's browsing index.
 
 **7. Match percentages based on question answers**
 * Potential dates will be ranked by a percentage that corresponds to how close he or she matched to personality questions answered by the user.
