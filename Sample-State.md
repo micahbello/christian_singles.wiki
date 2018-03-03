@@ -47,8 +47,8 @@ Sample State
     occupation: null,
     religion: "Christian Reformed",
     image: "image_url"
-  }
- },
+    }
+  },
  UI: {
   session: {
     id: 34,
