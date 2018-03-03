@@ -85,10 +85,19 @@ Sample State
      "hiking"],
     preferred_first_date: ["a meal", 
     "to be surprised"],
-    discovery_preferences: {seeking: male,
+    discovery_preferences: {seeking: [male],
       age: 38-35, distance: >=100, 
       religion: ["Pentecostal"],
-      relationship_type: [ "long-term", "marriage"]
+      relationship_type: [ "long-term", "marriage"], 
+      height: 40-510,
+      education: [],
+      church_attendance: ["Attend church every week", "attend church on special occasions"],
+      have_kids: [],
+      want_kids: [],
+      willingness_to_relocate: ["I'd relocate", "Won't relocate"],
+      marital_status: [],
+      language: ["Hebrew"],
+      ethnicity: []
      }
    }
  },
