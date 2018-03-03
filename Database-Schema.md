@@ -2,9 +2,16 @@
 
 | column name   | data type     | details|
 | ------------- |:-------------:| -----:|
-| id            | right-aligned | $1600 |
-| username      | centered      |   $12 |
-| password_digest | are neat      |    $1 |
-| main_image_url       | right-aligned | $1600 |
-| username      | centered      |   $12 |
-| password_digest | are neat      |    $1 |
+| id            | integer |  |
+| username      | string      |  |
+| password_digest | string     |    |
+| main_image_url | string | |
+| session_token  | string     |  |
+| age          | interger      |    |
+| location | string      |  |
+| occupation | string      |    |
+| religion | string     |  |
+
+
+***
+**users_info**
