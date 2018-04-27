@@ -20,7 +20,8 @@
 #### Matches
 `GET /api/matches` - shows browsing index of matched users along with percentages
 
-###Frontend Routes
+### Frontend Routes
+
 `/` - landing
 
 `/login` - login
