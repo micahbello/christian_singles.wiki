@@ -20,17 +20,19 @@
 #### Matches
 `GET /api/matches` - shows browsing index of matched users along with percentages
 
+###Frontend Routes
+`/` - landing
 
+`/login` - login
 
-Frontend Routes
+`/signup` - signup
 
-*login/
-*signup/
-*browse/new (browse through new potential matches)
-*browse/online (browse through online potential matches)
-*browse/distance (browse through potential matches listed by distance desc)
-*browse/score (browse through potential matches listed by match score desc)
-*messages/ (view current user's chat history)
-*discovery-preferences/ (edit and update search preferences)
+`/browse` - browse matches
+
+`/profile/:userId` - view user profile
+
+`/editprofile` - edit profile
+
+`/discoverypreferences` - edit match preferences
 
 
