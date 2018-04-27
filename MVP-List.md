@@ -18,8 +18,10 @@ Christian Singles is a dating application that allows users to sign up, create a
 * Potential dates are ranked by a percentage that corresponds to how close he or she matches to personality questions answered by the user.
 
 ### Future features to implement
+
 **1. Messaging
 * Users will be able to contact potential matches that they find appealing through instant messaging.
+
 **2. "Winks" and "Hearts"
 * Users will be able to send "winks" or "hearts" to each other.
 
